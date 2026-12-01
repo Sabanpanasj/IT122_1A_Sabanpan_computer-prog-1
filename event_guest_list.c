@@ -25,7 +25,8 @@ char rsvp[MAX_GUESTS]    = {'Y', 'Y', 'N', 'Y', 'Y', 'N', 'Y', 'Y'};  /* 'Y' or 
 int  guestCount = 8;            /* number of guests currently stored */
 
 
-/* ---------- helper functions ---------- */
+ /* ---------- helper functions ---------- */
+ 
 
 /* Copies src to dest in lowercase (used for case-insensitive work) */
 int toLowerStr(char src[], char dest[]) {
