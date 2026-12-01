@@ -24,6 +24,7 @@ int  tableNo[MAX_GUESTS] = {1, 1, 2, 2, 3, 3, 4, 4};
 char rsvp[MAX_GUESTS]    = {'Y', 'Y', 'N', 'Y', 'Y', 'N', 'Y', 'Y'};  /* 'Y' or 'N' */
 int  guestCount = 8;            /* number of guests currently stored */
 
+
 /* ---------- helper functions ---------- */
 
 /* Copies src to dest in lowercase (used for case-insensitive work) */
